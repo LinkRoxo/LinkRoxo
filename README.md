@@ -62,5 +62,5 @@ The pinned repositories above represent the projects that best reflect my curren
 ## GitHub snapshot
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LinkRoxo&layout=compact&langs_count=8&hide_border=true&title_color=0969da&text_color=24292f&bg_color=ffffff" alt="Top languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LinkRoxo&layout=compact&langs_count=8&hide_border=true&title_color=F92672&text_color=F8F8F2&bg_color=272822" alt="Top languages" />
 </p>
